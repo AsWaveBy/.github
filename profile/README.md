@@ -15,9 +15,9 @@ An English writing tool for native Chinese speakers — helping you write natura
 
 为中文母语者打造的英文写作工具——不只是写对，更要写得自然、自信。
 
-![Status](https://img.shields.io/badge/Status-In%20private%20development-0284c7?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Free%20beta-0284c7?style=flat-square)
 
-Swash is currently in private development and isn't available to download yet. More details are on [aswaveby.com](https://aswaveby.com).
+The free online beta is live at [swash.aswaveby.com](https://swash.aswaveby.com) — no account or API key needed. The source code is public in [AsWaveBy/Swash](https://github.com/AsWaveBy/Swash) under the MIT License.
 
 ## How we build
 
@@ -32,7 +32,7 @@ Swash is currently in private development and isn't available to download yet. M
 
 AsWaveBy 为全球开发者与团队打造开源软件。
 
-我们正在开发 **Swash**：一款面向中文母语者的英文写作工具，帮助你写出自然、自信的英文，而不只是“没有语法错误”的英文。Swash 目前处于内部开发阶段，尚未公开发布，详情见 [aswaveby.com](https://aswaveby.com)。
+**Swash** 是一款面向中文母语者的英文写作工具，帮助你写出自然、自信的英文，而不只是“没有语法错误”的英文。免费在线 beta 已上线：[swash.aswaveby.com](https://swash.aswaveby.com)，无需账号或 API key；源码已在 [AsWaveBy/Swash](https://github.com/AsWaveBy/Swash) 以 MIT 许可公开。
 
 我们的原则很简单：核心开源、状态诚实、小而专注——宁愿把一个工具做好，也不做一套什么都差一点的套装。
 
