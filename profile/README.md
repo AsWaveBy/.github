@@ -13,6 +13,8 @@
 
 An English writing tool for native Chinese speakers — helping you write natural, confident English, not just correct English.
 
+为中文母语者打造的英文写作工具——不只是写对，更要写得自然、自信。
+
 ![Status](https://img.shields.io/badge/Status-In%20private%20development-0284c7?style=flat-square)
 
 Swash is currently in private development and isn't available to download yet. More details are on [aswaveby.com](https://aswaveby.com).
@@ -22,6 +24,19 @@ Swash is currently in private development and isn't available to download yet. M
 - **Open-source core.** The heart of what we make is open for anyone to use, inspect, and build on.
 - **Honest status.** If something is in development, we say so. No vaporware, no inflated claims.
 - **Small and focused.** We would rather ship one tool that does its job well than a suite that does everything halfway.
+
+<details>
+<summary><strong>中文简介</strong></summary>
+
+<br />
+
+AsWaveBy 为全球开发者与团队打造开源软件。
+
+我们正在开发 **Swash**：一款面向中文母语者的英文写作工具，帮助你写出自然、自信的英文，而不只是“没有语法错误”的英文。Swash 目前处于内部开发阶段，尚未公开发布，详情见 [aswaveby.com](https://aswaveby.com)。
+
+我们的原则很简单：核心开源、状态诚实、小而专注——宁愿把一个工具做好，也不做一套什么都差一点的套装。
+
+</details>
 
 ## Get in touch
 
